@@ -8,7 +8,7 @@ Each repository corresponds to a chapter in the book and contains runnable, prod
 
 ## 🗺️ Production Architecture & Companion Code Map
 
-Follow a single production agent request from initial user query to an idempotent, race-free committed write. Every node in the diagram below corresponds to a companion repository in this organization.
+**There is no undo button once an autonomous agent mutates enterprise state**—a network retry becomes a duplicate charge, and an ungrounded retrieval becomes a corrupted system record. Follow a single request below from untrusted input to an idempotent, race-free committed write:
 
 [![Interactive Architecture Map](https://img.shields.io/badge/Architecture-Explore_Interactive_Map-4F46E5?style=for-the-badge&logo=google-cloud&logoColor=white)](https://the-write-path-code.github.io/.github/)
 [![Fail-Closed Security Rail](https://img.shields.io/badge/Safety-Fail--Closed_Safe_Stop-E11D48?style=for-the-badge)](https://the-write-path-code.github.io/.github/)
