@@ -58,3 +58,11 @@ cp .env.example .env   # add model/service keys only when running live demos
 uv sync
 uv run pytest
 ```
+
+---
+
+## 🔒 Copyright & Licensing
+
+Copyright © 2026 Mohit Aggarwal. **All rights reserved.**
+
+All repositories in this organization remain licensed to Mohit Aggarwal as companion materials for ***Building Safe Agentic AI for Enterprise Systems*** (*Wiley–IEEE Press*). This codebase is **not open-source software**—it is provided solely for personal study and local evaluation by readers of the book. No part of these repositories may be reproduced, redistributed, sublicensed, or used elsewhere without prior written approval from Mohit Aggarwal and John Wiley & Sons, Inc. (Wiley).
